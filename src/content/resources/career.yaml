@@ -375,6 +375,11 @@ resources:
     description: A free guide to front-end interviews covering JavaScript, CSS and UI questions.
     type: guide
     tags: [frontend, interviews]
+  - title: FrontendAtlas Interview Questions
+    link: https://frontendatlas.com/interview-questions/essential
+    description: Free front-end interview questions on JavaScript, CSS, HTML and frameworks, each with an explained answer.
+    type: practice
+    tags: [frontend, interviews]
   - title: DevOps Exercises
     link: https://github.com/bregman-arie/devops-exercises
     description: Thousands of DevOps, cloud and Linux interview questions with answers.

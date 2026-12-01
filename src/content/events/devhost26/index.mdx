@@ -2,7 +2,17 @@
 name: DevHost 2026
 date: 2026-11-12
 location: Sahyadri College of Engineering & Management, Mangaluru
+cover: "./cover.png"
 ---
+
+import { Image } from "astro:assets";
+import photo1 from "./1.jpg";
+import photo2 from "./2.jpg";
+import photo3 from "./3.jpg";
+import photo4 from "./4.jpg";
+import photo5 from "./5.jpg";
+import photo4 from "./4.jpg";
+import photo5 from "./5.jpg";
 
 _Ideas That Echo Through Time_
 
@@ -133,3 +143,33 @@ Six competitions ran over the first two days. Each was named after a figure or e
 - **2:30 PM onwards:** Valedictory ceremony, with Amitha Ramesh, Manager of R&D Digital Welfare at EG, as chief guest
 
 Full details are on the DevHost 2026 website.
+
+## Media
+
+<div class="not-prose grid grid-cols-2 gap-3">
+  <Image
+    src={photo1}
+    alt="DevHost 2026 group photo"
+    class="col-span-2 w-full rounded-lg"
+  />
+  <Image
+    src={photo2}
+    alt="Participants working on laptops"
+    class="aspect-[3/2] w-full rounded-lg object-cover"
+  />
+  <Image
+    src={photo3}
+    alt="Mentors and organizers discussing a project on a laptop"
+    class="aspect-[3/2] w-full rounded-lg object-cover"
+  />
+  <Image
+    src={photo4}
+    alt="Team pitching their project to the judges"
+    class="aspect-[3/2] w-full rounded-lg object-cover"
+  />
+  <Image
+    src={photo5}
+    alt="Participants hacking in the lab"
+    class="aspect-[3/2] w-full rounded-lg object-cover"
+  />
+</div>

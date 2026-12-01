@@ -559,3 +559,8 @@ resources:
     description: Bite-sized interactive UX and UI lessons and skill tests, with a free tier.
     type: practice
     tags: [ux, ui, beginner-friendly]
+  - title: Choice Overload Test Kit
+    link: https://www.uiuxacademy.com/post/choice-overload-test-kit
+    description: A practical kit for evaluating choice overload and Hick's Law through usability testing.
+    type: guide
+    tags: [ux, usability, user-testing]

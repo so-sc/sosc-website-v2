@@ -498,6 +498,11 @@ resources:
     description: Free public-domain PBR materials and textures.
     type: tool
     tags: [assets, textures]
+  - title: Grab3D
+    link: https://grab3d.com/
+    description: Over 3,000 free CC0 3D models for games, many characters rigged with walk and run animations.
+    type: tool
+    tags: [assets, 3d]
   - title: Mixamo
     link: https://www.mixamo.com/
     description: Adobe's free auto-rigger and library of character animations.

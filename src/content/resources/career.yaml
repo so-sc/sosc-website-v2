@@ -440,3 +440,8 @@ resources:
     description: Thousands of first-hand interview write-ups, filterable by company.
     type: community
     tags: [interviews, experiences]
+  - title: Coding Interview Intro
+    link: https://returnzero.dev/study/coding/concepts/coding-interview-intro
+    description: A free guide to algorithmic, practical coding, code review, and AI-assisted interview rounds, with preparation pointers for each.
+    type: guide
+    tags: [interviews, coding]

@@ -469,3 +469,8 @@ resources:
     description: The JavaScript library behind many famous web visualizations.
     type: docs
     tags: [visualization, javascript]
+  - title: Preserve CSV join identifiers in DuckDB
+    link: https://spreadsheettoapp.ai/guides/duckdb-csv-identifier-joins
+    description: A reproducible three-row exercise showing how mixed text and integer keys change joins, counts and totals.
+    type: practice
+    tags: [duckdb, sql, data-cleaning]

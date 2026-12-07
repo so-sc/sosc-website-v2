@@ -673,3 +673,8 @@ resources:
     description: Soren Johnson's podcast interviewing veteran game designers about their careers.
     type: podcast
     tags: [game-design, interviews]
+  - title: One moved goal makes a push-only warehouse puzzle impossible
+    link: https://playdrop-ai.github.io/creator-journal/en/create-a-box-pushing-warehouse-puzzle/
+    description: A free guide with a runnable test and playable example for checking legal moves and unreachable goals in a grid puzzle.
+    type: guide
+    tags: [game-design, algorithms, testing]

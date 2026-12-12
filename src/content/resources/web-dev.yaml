@@ -609,3 +609,8 @@ resources:
     description: Whirlwind tours of a language's syntax on a single page.
     type: cheatsheet
     tags: [javascript, typescript]
+  - title: Cloudbrowser
+    link: https://cloudbrowser.tv/browser-in-browser
+    description: Open your deployed site in a separate Chrome session to check what a first-time visitor sees.
+    type: tool
+    tags: [testing, browser, deployment]

@@ -559,3 +559,8 @@ resources:
     description: Bite-sized interactive UX and UI lessons and skill tests, with a free tier.
     type: practice
     tags: [ux, ui, beginner-friendly]
+  - title: How to use 3D hand gestures in Figma
+    link: https://www.handz.design/guides/3d-hand-gestures-figma/
+    description: See how to position and crop a pointing hand in Figma so it guides attention without covering the button.
+    type: guide
+    tags: [figma, ui, illustration]

@@ -481,3 +481,9 @@ resources:
     description: A five-hour Python course on searching, sorting, recursion and complexity.
     type: video
     tags: [algorithms, python]
+
+  - title: Sorting Network Visualizer
+    link: https://elysiatools.com/en/visualizations/sorting-network
+    description: Step through fixed compare-and-swap networks and compare the number of comparisons, swaps and parallel stages for different inputs.
+    type: tool
+    tags: [sorting, algorithms, parallel-computing]

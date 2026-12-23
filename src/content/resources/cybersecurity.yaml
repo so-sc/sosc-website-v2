@@ -5,7 +5,7 @@ order: 6
 path:
   - title: Linux first
     note: Most security work happens on the command line.
-    resources: [bandit]
+    resources: [linux-journey, bandit]
   - title: Learn by playing
     resources: [picoctf, tryhackme]
   - title: Web security
@@ -15,6 +15,12 @@ path:
   - title: Compete
     resources: [ctftime, hack-the-box, pwn-college]
 resources:
+  - title: Linux Journey
+    id: linux-journey
+    link: https://labex.io/linuxjourney
+    description: Free, open-source interactive lessons covering the Linux command line, file permissions, processes and networking.
+    type: course
+    tags: [linux, shell, networking, beginner-friendly]
   - title: OverTheWire, Bandit
     id: bandit
     link: https://overthewire.org/wargames/bandit/

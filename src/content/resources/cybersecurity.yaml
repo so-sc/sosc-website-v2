@@ -21,9 +21,9 @@ resources:
     description: A wargame that teaches Linux basics by making you hunt for passwords over SSH.
     type: practice
     tags: [linux, ctf]
-  - title: picoCTF
+  - title: CyLab Security Academy (formerly picoCTF)
     id: picoctf
-    link: https://picoctf.org/
+    link: https://cylabacademy.org/
     description: Carnegie Mellon's beginner-friendly CTF, with a year-round practice gym.
     type: practice
     tags: [ctf]
@@ -670,3 +670,8 @@ resources:
     description: A subreddit for technical security news, research and tools.
     type: community
     tags: [news, research]
+  - title: Codelivly
+    link: https://codelivly.com/
+    description: Free guided rooms, browser labs and CTF challenges for beginners in red and blue team skills.
+    type: practice
+    tags: [labs, ctf, beginner-friendly]
